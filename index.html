@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Data Fetcher - Task 7</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>User Data from API</h1>
+            <p>Fetching user information using JavaScript Fetch API</p>
+        </header>
+
+        <div class="controls">
+            <button id="fetchBtn" class="fetch-btn">Fetch Users</button>
+            <button id="reloadBtn" class="reload-btn">Reload Data</button>
+        </div>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Loading user data...</p>
+        </div>
+
+        <div id="error" class="error hidden">
+            <h3>⚠️ Error Occurred</h3>
+            <p id="errorMessage"></p>
+            <button id="retryBtn" class="retry-btn">Try Again</button>
+        </div>
+
+        <div id="userContainer" class="user-container">
+            <!-- User cards will be dynamically inserted here -->
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
