@@ -19,10 +19,10 @@ A web application that fetches user data from JSONPlaceholder API using JavaScri
 - Interactive Elements: Hover effects, smooth transitions, and button animations
 
 # 📁 Project Structure
-├── index.html      # Main HTML structure
-├── style.css       # CSS styling and animations
-├── script.js       # JavaScript functionality
-└── README.md       # Project documentation
+- ├── index.html      # Main HTML structure
+- ├── style.css       # CSS styling and animations
+- ├── script.js       # JavaScript functionality
+- └── README.md       # Project documentation
 
 # 🛠️ Technologies Used
 
@@ -44,3 +44,4 @@ A web application that fetches user data from JSONPlaceholder API using JavaScri
 ![list Screenshot](list.png)  
 
 ![error Screenshot](error.png)  
+
